@@ -82,9 +82,14 @@ Regole per le sessioni Claude Code che lavorano su questo repository. Valgono se
 - Campi PORTE: `fam, id, t, ente, zona, km, kmt, tipo, pubb, stato (top, buono, attenzione), d, url`.
 - Link Indeed: il connettore da' solo la forma breve `to.indeed.com`. Il `jk` non va mai inventato.
 - Se il connettore Indeed non c'e' (ToolSearch "indeed" senza risultati, o server MCP "failed to connect", per
-  esempio il 10 novembre 2026 con errore -32429): non e' una scusa per saltare il giro. Si fanno tutte le altre
-  fonti. Le voci con link `to.indeed.com` non si ricontrollano e non si dichiarano aperte; vale la regola dei 30
-  giorni. Nel resoconto si scrive "Indeed non collegato" e quante voci Indeed non sono state ricontrollate. Non
+  esempio il 10 novembre 2026 con errore -32429): non e' una scusa per saltare il giro. **Prima di arrendersi si
+  riprova (Antonio, 5 dicembre 2026):** almeno 4 tentativi a distanza di circa 5 minuti l'uno dall'altro (in tutto
+  almeno 15 minuti), chiamando di nuovo uno strumento `mcp__Indeed__...` o facendo ToolSearch "indeed", che
+  ricollega il server. Tra un tentativo e l'altro si lavora sulle altre fonti, senza restare fermi. L'ultimo
+  tentativo si fa subito prima di scrivere il resoconto. Se un tentativo riesce, si fanno la verifica delle voci
+  Indeed e le ricerche Indeed come al solito. Se tutti falliscono, si fanno tutte le altre fonti. Le voci con link `to.indeed.com` non si ricontrollano e non si dichiarano aperte; vale la regola dei 30
+  giorni. Nel resoconto, in una riga ben visibile in alto, si scrive "Indeed non collegato", quanti tentativi
+  si sono fatti e a che ore, il messaggio di errore, e quante voci Indeed non sono state ricontrollate. Non
   si prova a leggere indeed.com direttamente (403). Si dice ad Antonio di riconnettere Indeed nella pagina dei
   connettori di Claude.
 - Nessun annuncio inventato. URL reali. Nessuna scadenza dedotta. Distanze non verificate dichiarate come
